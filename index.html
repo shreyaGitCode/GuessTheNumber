@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the right number</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="wrapper">
+        <h1>Number guessing game</h1>
+        <h4>Try and guess a random the right number.</h4>
+        <h4>You have 10 attempts to guess the right number.</h4>
+    
+    <div>
+        <form class="form">
+            <div>
+                <h4>
+                <label for="guessField" id="guess">Guess a number</label>
+                <p>(Between 1 and 100)</p>
+                </h4>
+            </div>
+            <h4>
+                <input type="text" id="guessField" class="guessField">
+            </h4>
+            <div>
+                <input type="submit" id="submit" value="Submit guess" class="guessSubmit">
+            </div>
+        </form>
+
+        <div class="resultParas">
+            <p><h4>Previous Guesses: <span class="guesses"></span></h4></p>
+
+            <p><h4>Guesses Remaining: <span class="remGuesses">10</span></h4></p>
+
+            <p class="lowHigh"></p>
+        </div>
+    </div>
+    </div>
+</body>
+<script src="guessTheNum.js"></script>
+</html>
